@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GZip.Test/GZip.Test.csproj" />
+  <Project Path="GZip/GZip.csproj" />
+</Solution>

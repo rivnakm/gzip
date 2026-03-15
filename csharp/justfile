@@ -1,0 +1,6 @@
+build:
+    dotnet build GZip.slnx
+
+test: build
+    dotnet run --project GZip.Test/GZip.Test.csproj -- --output Detailed
+
